@@ -59,7 +59,7 @@
   <article class="card">
     <span class="st">Em produção</span>
     <p>Implantado na Pollo Loko, em São José dos Campos. Lê as planilhas do PDV, processa com Pandas e gera o relatório do dia pronto para o WhatsApp, distribuído como executável portátil. Reduziu o fechamento de caixa de 20 minutos para cerca de 30 segundos e está em uso diário desde o lançamento. Os requisitos foram levantados direto com o cliente, com manutenção contínua desde então.</p>
-    <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Tkinter</span><span class="chip">PyInstaller</span></div>
+    <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span></div>
     <div class="links"><a class="btn" href="https://github.com/Wellington-Roveder/FechaBot-MVP" target="_blank" rel="noopener">Código do MVP</a></div>
   </article>
 </div></section>
@@ -69,9 +69,8 @@
   <p class="sub">A partir da validação do MVP, qualquer negócio poderá configurar seus filtros e seu template de mensagem, enviar a planilha e receber o resumo no WhatsApp.</p>
   <article class="card">
     <span class="st">Em desenvolvimento</span>
-    <p><strong>10 de 11 sprints concluídos.</strong> Falta a sprint de cobrança, deploy e onboarding. O envio real de mensagens já foi testado ponta a ponta, com entrega confirmada no WhatsApp.</p>
-    <div class="bar" role="img" aria-label="10 de 11 sprints concluídos"><i style="width:91%"></i></div>
-    <div class="chips"><span class="chip">FastAPI</span><span class="chip">Next.js</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Celery</span><span class="chip">Docker</span><span class="chip">Cloudflare R2</span><span class="chip">JWT</span><span class="chip">Meta Cloud API</span></div>
+    <p>O SaaS multi-tenant está em desenvolvimento. A evolução inclui assistente com Claude API e 66 testes automatizados em CI.</p>
+    <div class="chips"><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Celery</span><span class="chip">Claude API</span></div>
   </article>
 </div></section>
 
@@ -100,13 +99,10 @@
 
 <section class="sec" id="ci"><div class="w">
   <h2>CI/CD e testes</h2>
-  <p class="sub">Todo push passa por um pipeline com lint, aplicação do schema do banco e testes, com cobertura mínima travada.</p>
+  <p class="sub">O SaaS tem 66 testes automatizados em CI.</p>
   <dl class="stats" style="margin-top:0;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
-    <div><dt>66</dt><dd>Testes automatizados a cada push: webhook, filtros, processamento, serviços e armazenamento</dd></div>
-    <div><dt>46,9%</dt><dd>Cobertura atual, com piso de 40% no pipeline (o build quebra abaixo disso)</dd></div>
-    <div><dt>21</dt><dd>Execuções do GitHub Actions, incluindo falhas reais corrigidas antes do merge</dd></div>
+    <div><dt>66</dt><dd>Testes automatizados em CI</dd></div>
   </dl>
-  <p class="sub" style="margin-top:24px">O pipeline roda <code>ruff</code> e depois <code>pytest --cov</code>. A régua de cobertura sobe junto com os testes novos, em vez de perseguir um número bonito sem substância.</p>
   <h3>Como navegar o repositório</h3>
   <pre>fechabot-case-study/
 ├── README.md        visão geral
